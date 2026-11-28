@@ -38,6 +38,7 @@ This repository contains my learning journey in **C** and **C++**, including:
   * Linear search
   * Binary search 
 *  Linked list
+*  Knapsack algorithm
 
 
 
