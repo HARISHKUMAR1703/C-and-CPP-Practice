@@ -1,0 +1,7 @@
+weight : 1 benefit : 9 added for: 1 kg
+weight : 2 benefit : 7 added for: 2 kg
+weight : 1 benefit : 2 added for: 1 kg
+weight : 3 benefit : 5 added for: 3 kg
+weight : 6 benefit : 8 added for: 6 kg
+weight : 5 benefit : 3 added for: 2 kg
+total profit :32.2
